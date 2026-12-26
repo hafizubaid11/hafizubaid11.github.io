@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aap Ka Restaurant</title>
+<style>
+:root{--dark:#1f1410;--red:#a4341f;--gold:#e8b04b;--cream:#fbf5ea}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,Arial,sans-serif;background:var(--cream);color:var(--dark);line-height:1.6}
+nav{position:sticky;top:0;background:var(--dark);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 20px}
+nav b{color:var(--gold)}
+nav a{color:#fff;text-decoration:none;margin-right:14px}
+header{background:linear-gradient(135deg,var(--dark),var(--red));color:#fff;text-align:center;padding:90px 20px}
+h1{font:700 clamp(2.2rem,8vw,4rem)/1.15 Georgia,serif}
+h2{font:700 2rem Georgia,serif;color:var(--red);text-align:center;margin-bottom:24px}
+.btn{display:inline-block;background:var(--gold);color:var(--dark);padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:700;margin-top:24px}
+section{max-width:960px;margin:auto;padding:56px 20px;scroll-margin-top:70px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 4px 16px #0001}
+.card h3{color:var(--red);margin-bottom:10px}
+li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px dashed #ccc;padding:8px 0}
+.center{text-align:center}
+footer{background:var(--dark);color:#ddd;text-align:center;padding:20px}
+
+body{background:#120c0a;color:#f6ecdd}
+nav{background:#120c0ae6;backdrop-filter:blur(8px);border-bottom:1px solid #e8b04b44;z-index:5}
+header{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 120%,#c2461f 0,#5a1a10 35%,#120c0a 75%)}
+header>*{animation:up .9s both}header h1{color:var(--gold);animation-delay:.15s}header p{animation-delay:.3s;font-size:1.2rem}header .btn{animation-delay:.45s}
+.plate{font-size:5rem;filter:drop-shadow(0 0 30px #e8b04b99)}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+h2{color:var(--gold)}h2::after{content:"";display:block;width:70px;height:3px;background:var(--red);margin:8px auto}
+.card{background:linear-gradient(160deg,#2a1b15,#1b110e);border:1px solid #e8b04b33;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 12px 30px #e8b04b33}
+.card h3{color:var(--gold);font-size:1.3rem}li{border-color:#ffffff22}li span:last-child{color:var(--gold);font-weight:700;white-space:nowrap}
+.icon{font-size:3rem;display:block;margin-bottom:8px}
+.btn{box-shadow:0 0 24px #e8b04b66;transition:.3s}.btn:hover{transform:scale(1.07)}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#073b1b;padding:14px 18px;border-radius:30px;font-weight:700;text-decoration:none;box-shadow:0 4px 18px #0008;z-index:6}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}.reveal.show{opacity:1;transform:none}
+footer{padding-bottom:90px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><b>Aap Ka Restaurant</b><div><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></div></nav>
+<header>
+<div class="plate">🍛</div>
+<h1>Asli Desi Zaiqa</h1>
+<p>Taaza khana, garam naan aur ghar jaisa mahaul</p>
+<a class="btn" href="#menu">Menu Dekhein</a>
+</header>
+<section id="about" class="center reveal">
+<h2>Hamare Bare Mein</h2>
+<p>Yahan apne restaurant ki kahani likhein: kab shuru hua, kya khaas hai, aur log kyun aayein.</p>
+</section>
+<section class="reveal"><h2>Hamari Khaasiyat</h2><div class="grid center">
+<div class="card"><span class="icon">🔥</span><h3>Koyle Ki BBQ</h3><p>Dheemi aanch par bhuna hua zaiqa</p></div>
+<div class="card"><span class="icon">🌿</span><h3>Taaza Ajza</h3><p>Ghar ke masale, taaza sabzi</p></div>
+<div class="card"><span class="icon">👨‍👩‍👧</span><h3>Family Hall</h3><p>Ghar walon ke saath sukoon se baithein</p></div>
+</div></section>
+<section id="menu" class="reveal">
+<h2>Menu</h2>
+<div class="grid">
+<div class="card"><h3>Main Course</h3><ul>
+<li><span>Chicken Karahi (Half)</span><span>Rs 900</span></li>
+<li><span>Mutton Karahi (Half)</span><span>Rs 1600</span></li>
+<li><span>Chicken Biryani</span><span>Rs 350</span></li></ul></div>
+<div class="card"><h3>BBQ</h3><ul>
+<li><span>Chicken Tikka</span><span>Rs 400</span></li>
+<li><span>Seekh Kabab (4)</span><span>Rs 600</span></li>
+<li><span>Malai Boti</span><span>Rs 650</span></li></ul></div>
+<div class="card"><h3>Drinks &amp; Meetha</h3><ul>
+<li><span>Lassi</span><span>Rs 200</span></li>
+<li><span>Doodh Patti</span><span>Rs 100</span></li>
+<li><span>Kheer</span><span>Rs 180</span></li></ul></div>
+</div>
+</section>
+<section id="contact" class="center reveal">
+<h2>Contact</h2>
+<p>Address: Apna pata yahan likhein<br>Timing: Apne auqaat yahan likhein<br>Phone: 03XX-XXXXXXX</p>
+<!-- WhatsApp: 92XXXXXXXXXX ki jagah apna number likhein -->
+<a class="btn" href="https://wa.me/92XXXXXXXXXX">WhatsApp Par Order Karein</a>
+</section>
+<footer>&copy; 2026 Aap Ka Restaurant</footer>
+<a class="wa" href="https://wa.me/92XXXXXXXXXX">WhatsApp Order</a>
+<script>
+const els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const o=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.1});els.forEach(e=>o.observe(e))}else els.forEach(e=>e.classList.add('show'));
+</script>
+</body>
+</html>
